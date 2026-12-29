@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy | Everyday Sim Lab</title>
+<main>
+  <nav><a href="./">Everyday Sim Lab</a></nav>
+  <h1>Privacy policy</h1>
+  <p>Everyday Sim Lab is a desktop production tool for the channel operator. It uses YouTube API Services to identify the authorized channel, upload videos selected by the operator and, when separately authorized, review channel performance.</p>
+  <h2>Connecting and uploading</h2>
+  <p>Google handles sign-in and issues authorization tokens. The tool stores the upload credentials in the operator’s local account so it can reconnect. It reads the channel name and ID to confirm the destination. When the operator requests an upload, the tool sends the selected MP4, title, category and private visibility setting to YouTube. It displays the resulting video ID and Studio link to the operator.</p>
+  <h2>Performance reports and optional AI analysis</h2>
+  <p>The optional analytics workflow uses separately supplied credentials to read video and channel metrics, including engaged views, average percentage viewed, daily views and subscriber gains and losses. The operator uses these reports to compare edits and plan future episodes. When the operator enables the live AI analyst, the tool sends OpenAI the editorial playbook and eligible experiment comparisons, including experiment labels and performance figures. The local analysis mode processes those comparisons on the operator’s machine.</p>
+  <h2>Storage and deletion</h2>
+  <p>The operator controls the local credentials, saved reports and experiment records. They can disconnect the app through <a href="https://security.google.com/settings/security/permissions">Google Account permissions</a>. To remove local copies, delete the app’s saved YouTube token file (<code>~/.config/everyday-sim-lab/youtube-token.json</code>), clear any separately configured analytics credentials and delete saved reports and channel-specific experiment records from the workspace. To remove a video already uploaded, use <a href="https://studio.youtube.com/">YouTube Studio</a>.</p>
+  <h2>Questions and deletion requests</h2>
+  <p>For privacy questions, complaints or requests to delete data held by the operator, contact Everyday Sim Lab at <a href="mailto:aakarshs@outlook.com">aakarshs@outlook.com</a>.</p>
+  <p>Google describes how it handles data in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. Use of YouTube through this tool is subject to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>.</p>
+</main>
+</html>
